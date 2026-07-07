@@ -23,7 +23,7 @@ function Navbar() {
             <img src={GlobalIcon} width={25} alt="Global icon" />
             <div class="lang-select-wrapper">
   <select name="languages" id="languages" class="lang-select">
-    <option value="uzbek">O'zbekc href=''a</option>
+    <option value="uzbek">O'zbekcha</option>
     <option value="russian">Ruscha</option>
     <option value="english">Inglizcha</option>
   </select>
