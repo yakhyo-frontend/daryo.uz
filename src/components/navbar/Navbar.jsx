@@ -20,10 +20,10 @@ function Navbar() {
             <span className="currency" style={{color: 'black'}}>RUB : 166.54 <span style={{color: 'grey'}}>so'm</span></span>
           </div>
           <div className="top-actions">
-            <img src={GlobalIcon} width={25} alt="Image" />
+            <img src={GlobalIcon} width={25} alt="Global icon" />
             <div class="lang-select-wrapper">
   <select name="languages" id="languages" class="lang-select">
-    <option value="uzbek">O'zbekcha</option>
+    <option value="uzbek">O'zbekc href=''a</option>
     <option value="russian">Ruscha</option>
     <option value="english">Inglizcha</option>
   </select>
@@ -35,41 +35,41 @@ function Navbar() {
         <h1 className="nav-icon">DARYO</h1>
         <ul className="nav-list">
           <li className="nav-item active">
-            <a className="nav-link">
+            <a href='' className="nav-link">
               <span>O'zbekiston</span>
             </a>
           </li>
           <li className="nav-item">
-            <a className="nav-link">
+            <a href='' className="nav-link">
               Markaziy Osiyo
             </a>
           </li>
           <li className="nav-item">
-            <a className="nav-link">
+            <a href='' className="nav-link">
               Dunyo
             </a>
           </li>
           <li className="nav-item">
-            <a className="nav-link">
+            <a href='' className="nav-link">
               Pul
             </a>
           </li>
           <li className="nav-item">
-            <a className="nav-link">
+            <a href='' className="nav-link">
               Sport
             </a>
           </li>
           <li className="nav-item">
-            <a className="nav-link">
+            <a href='' className="nav-link">
               Layfstayl
             </a>
           </li>
         </ul>
         <div className="search-box">
-          <img src={SearchIcon} width={25} alt="Image" />
+          <img src={SearchIcon} width={25} alt="Search Icon" />
         </div>
         <div className="user-box">
-          <img src={UserIcon} width={25} alt="Image" />
+          <img src={UserIcon} width={25} alt="User Icon" />
           <p className="user-title">Kabinet</p>
         </div>
       </nav>

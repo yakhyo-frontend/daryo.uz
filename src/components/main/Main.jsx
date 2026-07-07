@@ -39,7 +39,7 @@ function Main() {
         <div className="left-side">
           <div className="main-news">
             <div className="main-news-img">
-              <img src={AQSHIcon} alt="Image"/>
+              <img src={AQSHIcon} alt="date"/>
             </div>
             <div className="main-news-info">
               <h2>
@@ -52,7 +52,7 @@ function Main() {
                 ma'lum qildi...
               </p>
               <span className="date">
-                <img src={CalendarIcon} width={15} alt="Image"/> Bugun, 10:52
+                <img src={CalendarIcon} width={15} alt="Date"/> Bugun, 10:52
               </span>
             </div>
           </div>
@@ -406,7 +406,7 @@ function Main() {
 
         <div className="right-side">
           <div className="widget">
-            <img src={YangiliklarIcon} alt="Image" />
+            <img src={YangiliklarIcon} alt="yangiliklar icon" />
             <h3 className="widget-title">So'nggi yangiliklar</h3>
             <ul className="side-list">
               <li>
@@ -632,7 +632,7 @@ function Main() {
           className="video-content container"
           style={{ position: "relative" }}
         >
-          <img src={VideoIcon} alt="Image" />
+          <img src={VideoIcon} alt="video-icon" />
           <span className="play-icon">▶</span>
           <h4>"Hantavirusga qarshi vaksina yo'q" — Nurmat Otabekov</h4>
         </div>
